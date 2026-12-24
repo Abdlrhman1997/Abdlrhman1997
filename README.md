@@ -1,8 +1,6 @@
 # Hi, I'm Abdlrhman Hegazy 👋
 
-Senior ERPNext & Frappe Developer | Product Engineer
-
-I architect and ship enterprise ERP systems end-to-end: from requirements and UX research to backend engineering, deployment, and production support. 3+ years deep in the Frappe/ERPNext ecosystem across Manufacturing, Real Estate CRM, HR & Payroll, Stock, POS, and more.
+3+ years Product Engineer
 
 - 🔧 Built **3 production-grade custom Frappe apps** and **50+ enterprise customizations**
 - 🚀 **5 production deployments** serving **80+ daily users**
@@ -47,7 +45,7 @@ Production integrations connecting ERPNext with Meta APIs, WhatsApp Business, AI
 
 ## ✍️ Writing
 
-I write about ERPNext, Frappe development, and product engineering on [Medium](https://medium.com/@abdlrhman.hegazy).
+I write about product engineering on [Medium](https://medium.com/@abdlrhman.hegazy).
 
 ## 📫 Let's Connect
 
