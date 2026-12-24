@@ -52,4 +52,4 @@ I write about product engineering on [Medium](https://medium.com/@abdlrhman.hega
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/abdlrhman-hegazy-b57765219)
 [![Medium](https://img.shields.io/badge/Medium-000000?style=flat&logo=medium&logoColor=white)](https://medium.com/@abdlrhman.hegazy)
 [![Behance](https://img.shields.io/badge/Behance-1769FF?style=flat&logo=behance&logoColor=white)](https://behance.net/abdlrhmanh2bfd)
-[![Email](https://img.shields.io/badge/Email-abdlrhman.hegazy%40yahoo.com-D14836?style=flat&logo=maildotru&logoColor=white)](mailto:abdlrhman.hegazy@yahoo.com)
+[![Email](https://img.shields.io/badge/Email-abdlrhman.hegazy%40yahoo.com-D14836?style=flat&logo=maildotru&logoColor=white)](mailto:abdlrhmanhegazy4@gmail.com)
