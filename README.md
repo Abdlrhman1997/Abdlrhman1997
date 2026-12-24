@@ -45,7 +45,7 @@ Production integrations connecting ERPNext with Meta APIs, WhatsApp Business, AI
 
 ## ✍️ Writing
 
-I write about product engineering on [Medium](https://medium.com/@abdlrhman.hegazy).
+I write on [Medium](https://medium.com/@abdlrhman.hegazy).
 
 ## 📫 Let's Connect
 
